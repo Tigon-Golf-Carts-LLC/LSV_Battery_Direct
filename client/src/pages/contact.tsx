@@ -172,7 +172,7 @@ export default function Contact() {
             {contactMethods.map((method, index) => {
               const Icon = method.icon;
               return (
-                <Card key={index} className={`text-center ${method.primary ? 'ring-2 ring-evbd-orange' : ''}`}>
+                <Card key={index} className={`text-center ${method.primary ? 'ring-2 ring-lsvbd-orange' : ''}`}>
                   <CardContent className="p-6">
                     {method.primary && (
                       <Badge className="mb-4 bg-lsvbd-orange text-white">Recommended</Badge>

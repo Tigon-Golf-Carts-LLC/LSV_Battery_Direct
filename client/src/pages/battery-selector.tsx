@@ -195,7 +195,7 @@ export default function BatterySelector() {
           /* Results Section */
           <div>
             {/* Results Header */}
-            <Card className="mb-8 bg-gradient-to-r from-evbd-blue to-evbd-green text-white">
+            <Card className="mb-8 bg-gradient-to-r from-lsvbd-blue to-lsvbd-green text-white">
               <CardContent className="p-8 text-center">
                 <CheckCircle className="h-16 w-16 mx-auto mb-4 text-lsvbd-blue" />
                 <h2 className="text-3xl font-bold text-lsvbd-orange mb-4">

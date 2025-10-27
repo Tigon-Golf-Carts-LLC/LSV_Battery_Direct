@@ -544,7 +544,7 @@ export default function BatteryGuide() {
 
         {/* Final CTA Section */}
         <section className="mt-16">
-          <Card className="p-8 text-center bg-gradient-to-r from-evbd-blue to-evbd-green text-white">
+          <Card className="p-8 text-center bg-gradient-to-r from-lsvbd-blue to-lsvbd-green text-white">
             <h3 className="text-3xl font-bold text-lsvbd-orange mb-4">
               Ready to Choose Your TIGON Batteries?
             </h3>
