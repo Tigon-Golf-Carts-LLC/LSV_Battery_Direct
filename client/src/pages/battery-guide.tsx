@@ -11,8 +11,8 @@ import { useDocumentHead } from "@/hooks/use-document-head";
 export default function BatteryGuide() {
   // Set SEO metadata
   useDocumentHead({
-    title: "Complete Electric Vehicle Battery Buying Guide 2025 | EV Battery Direct",
-    description: "Everything you need to know before you buy Golf Cart Batteries - voltage configurations, technology options, and maintenance from EV Battery Direct experts. Shop now! Call 1-844-888-7732.",
+    title: "Complete low speed vehicle battery Buying Guide 2025 | LSV Battery Direct",
+    description: "Everything you need to know before you buy Golf Cart Batteries - voltage configurations, technology options, and maintenance from LSV Battery Direct experts. Shop now! Call 1-844-888-7732.",
     ogImage: "/og/logo.png",
     ogImageWidth: 512,
     ogImageHeight: 512
@@ -163,7 +163,7 @@ export default function BatteryGuide() {
       <section className="bg-white border-b">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <div className="text-center">
-            <h1 className="text-4xl lg:text-5xl font-bold text-evbd-orange mb-6">
+            <h1 className="text-4xl lg:text-5xl font-bold text-lsvbd-orange mb-6">
               Complete TIGON Batteries Guide 2025
             </h1>
             <p className="text-xl text-gray-600 max-w-4xl mx-auto mb-8">
@@ -172,7 +172,7 @@ export default function BatteryGuide() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-888-7732">
-                <Button size="lg" className="bg-evbd-orange text-white px-8 py-4 text-lg hover:bg-orange-600">
+                <Button size="lg" className="bg-lsvbd-orange text-white px-8 py-4 text-lg hover:bg-orange-600">
                   <Phone className="h-5 w-5 mr-2" />
                   Call TIGON Experts: 1-844-888-7732
                 </Button>
@@ -200,7 +200,7 @@ export default function BatteryGuide() {
           {/* Voltage Guide Tab */}
           <TabsContent value="voltage" className="mt-8" id="voltage-guide">
             <div className="mb-8">
-              <h2 className="text-3xl font-bold text-evbd-orange mb-4">
+              <h2 className="text-3xl font-bold text-lsvbd-orange mb-4">
                 Golf Cart Battery Voltage Guide
               </h2>
               <p className="text-lg text-gray-600 max-w-4xl">
@@ -213,13 +213,13 @@ export default function BatteryGuide() {
             <div className="space-y-6">
               {voltageGuide.map((voltage) => (
                 <Card key={voltage.voltage} className="overflow-hidden">
-                  <CardHeader className="bg-evbd-blue/5">
+                  <CardHeader className="bg-lsvbd-blue/5">
                     <div className="flex items-center justify-between">
                       <CardTitle className="text-2xl flex items-center">
-                        <Battery className="h-6 w-6 mr-2 text-evbd-blue" />
+                        <Battery className="h-6 w-6 mr-2 text-lsvbd-blue" />
                         {voltage.voltage} Battery Systems
                       </CardTitle>
-                      <Badge className="bg-evbd-green text-white">TIGON Available</Badge>
+                      <Badge className="bg-lsvbd-green text-white">TIGON Available</Badge>
                     </div>
                     <p className="text-gray-600">{voltage.description}</p>
                   </CardHeader>
@@ -227,13 +227,13 @@ export default function BatteryGuide() {
                     <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
                       <div>
                         <h4 className="font-semibold mb-2 flex items-center">
-                          <Settings className="h-4 w-4 mr-1 text-evbd-blue" />
+                          <Settings className="h-4 w-4 mr-1 text-lsvbd-blue" />
                           Configurations
                         </h4>
                         <ul className="text-sm space-y-1">
                           {voltage.configurations.map((config, idx) => (
                             <li key={idx} className="flex items-center">
-                              <CheckCircle className="h-3 w-3 mr-2 text-evbd-blue" />
+                              <CheckCircle className="h-3 w-3 mr-2 text-lsvbd-blue" />
                               {config}
                             </li>
                           ))}
@@ -245,7 +245,7 @@ export default function BatteryGuide() {
                         <ul className="text-sm space-y-1">
                           {voltage.applications.map((app, idx) => (
                             <li key={idx} className="flex items-center">
-                              <CheckCircle className="h-3 w-3 mr-2 text-evbd-blue" />
+                              <CheckCircle className="h-3 w-3 mr-2 text-lsvbd-blue" />
                               {app}
                             </li>
                           ))}
@@ -253,11 +253,11 @@ export default function BatteryGuide() {
                       </div>
 
                       <div>
-                        <h4 className="font-semibold mb-2 text-evbd-blue">Advantages</h4>
+                        <h4 className="font-semibold mb-2 text-lsvbd-blue">Advantages</h4>
                         <ul className="text-sm space-y-1">
                           {voltage.pros.map((pro, idx) => (
                             <li key={idx} className="flex items-center">
-                              <CheckCircle className="h-3 w-3 mr-2 text-evbd-blue" />
+                              <CheckCircle className="h-3 w-3 mr-2 text-lsvbd-blue" />
                               {pro}
                             </li>
                           ))}
@@ -281,14 +281,14 @@ export default function BatteryGuide() {
               ))}
             </div>
 
-            <Card className="mt-8 p-6 bg-evbd-blue text-white">
+            <Card className="mt-8 p-6 bg-lsvbd-blue text-white">
               <h3 className="text-xl font-bold mb-4">Need Help Choosing the Right Voltage?</h3>
               <p className="mb-4 text-blue-100">
                 Our TIGON battery experts can help you determine the optimal voltage system 
                 for your specific golf cart or electric vehicle application.
               </p>
               <a href="tel:1-844-888-7732">
-                <Button className="bg-evbd-orange text-white hover:bg-orange-600">
+                <Button className="bg-lsvbd-orange text-white hover:bg-orange-600">
                   <Phone className="h-4 w-4 mr-2" />
                   Call TIGON Specialists: 1-844-888-7732
                 </Button>
@@ -299,7 +299,7 @@ export default function BatteryGuide() {
           {/* Technology Comparison Tab */}
           <TabsContent value="technology" className="mt-8">
             <div className="mb-8">
-              <h2 className="text-3xl font-bold text-evbd-orange mb-4">
+              <h2 className="text-3xl font-bold text-lsvbd-orange mb-4">
                 Understanding Battery Technologies
               </h2>
               <p className="text-lg text-gray-600 max-w-4xl">
@@ -317,7 +317,7 @@ export default function BatteryGuide() {
                       <CardTitle className="text-xl">{tech.technology}</CardTitle>
                       <div className="flex items-center gap-2">
                         <Badge variant="outline">{tech.price}</Badge>
-                        <Badge className="bg-evbd-green text-white">{tech.lifespan}</Badge>
+                        <Badge className="bg-lsvbd-green text-white">{tech.lifespan}</Badge>
                       </div>
                     </div>
                     <p className="text-gray-600">{tech.description}</p>
@@ -334,11 +334,11 @@ export default function BatteryGuide() {
                       </div>
 
                       <div>
-                        <h4 className="font-semibold mb-2 text-evbd-blue">Advantages</h4>
+                        <h4 className="font-semibold mb-2 text-lsvbd-blue">Advantages</h4>
                         <ul className="text-sm space-y-1">
                           {tech.pros.map((pro, idx) => (
                             <li key={idx} className="flex items-center">
-                              <CheckCircle className="h-3 w-3 mr-2 text-evbd-blue" />
+                              <CheckCircle className="h-3 w-3 mr-2 text-lsvbd-blue" />
                               {pro}
                             </li>
                           ))}
@@ -371,7 +371,7 @@ export default function BatteryGuide() {
           {/* Maintenance Tab */}
           <TabsContent value="maintenance" className="mt-8">
             <div className="mb-8">
-              <h2 className="text-3xl font-bold text-evbd-orange mb-4">
+              <h2 className="text-3xl font-bold text-lsvbd-orange mb-4">
                 TIGON Battery Maintenance Guide
               </h2>
               <p className="text-lg text-gray-600 max-w-4xl">
@@ -386,7 +386,7 @@ export default function BatteryGuide() {
                 <Card key={category.category}>
                   <CardHeader>
                     <CardTitle className="flex items-center">
-                      <Shield className="h-5 w-5 mr-2 text-evbd-blue" />
+                      <Shield className="h-5 w-5 mr-2 text-lsvbd-blue" />
                       {category.category}
                     </CardTitle>
                   </CardHeader>
@@ -394,7 +394,7 @@ export default function BatteryGuide() {
                     <ul className="space-y-2">
                       {category.tasks.map((task, idx) => (
                         <li key={idx} className="flex items-start">
-                          <CheckCircle className="h-4 w-4 mr-2 text-evbd-blue mt-0.5 flex-shrink-0" />
+                          <CheckCircle className="h-4 w-4 mr-2 text-lsvbd-blue mt-0.5 flex-shrink-0" />
                           <span className="text-sm">{task}</span>
                         </li>
                       ))}
@@ -457,7 +457,7 @@ export default function BatteryGuide() {
           {/* Installation Tab */}
           <TabsContent value="installation" className="mt-8">
             <div className="mb-8">
-              <h2 className="text-3xl font-bold text-evbd-orange mb-4">
+              <h2 className="text-3xl font-bold text-lsvbd-orange mb-4">
                 Professional Installation Guide
               </h2>
               <p className="text-lg text-gray-600 max-w-4xl">
@@ -475,7 +475,7 @@ export default function BatteryGuide() {
                     <Card key={step.step}>
                       <CardContent className="p-4">
                         <div className="flex items-start">
-                          <div className="bg-evbd-blue text-white rounded-full w-8 h-8 flex items-center justify-center font-bold mr-4 flex-shrink-0">
+                          <div className="bg-lsvbd-blue text-white rounded-full w-8 h-8 flex items-center justify-center font-bold mr-4 flex-shrink-0">
                             {step.step}
                           </div>
                           <div>
@@ -502,19 +502,19 @@ export default function BatteryGuide() {
                       <h4 className="font-semibold">Required Safety Equipment:</h4>
                       <ul className="text-sm space-y-1">
                         <li className="flex items-center">
-                          <CheckCircle className="h-3 w-3 mr-2 text-evbd-blue" />
+                          <CheckCircle className="h-3 w-3 mr-2 text-lsvbd-blue" />
                           Safety glasses and gloves
                         </li>
                         <li className="flex items-center">
-                          <CheckCircle className="h-3 w-3 mr-2 text-evbd-blue" />
+                          <CheckCircle className="h-3 w-3 mr-2 text-lsvbd-blue" />
                           Insulated tools
                         </li>
                         <li className="flex items-center">
-                          <CheckCircle className="h-3 w-3 mr-2 text-evbd-blue" />
+                          <CheckCircle className="h-3 w-3 mr-2 text-lsvbd-blue" />
                           Proper ventilation
                         </li>
                         <li className="flex items-center">
-                          <CheckCircle className="h-3 w-3 mr-2 text-evbd-blue" />
+                          <CheckCircle className="h-3 w-3 mr-2 text-lsvbd-blue" />
                           Fire extinguisher nearby
                         </li>
                       </ul>
@@ -522,16 +522,16 @@ export default function BatteryGuide() {
                   </CardContent>
                 </Card>
 
-                <Card className="bg-evbd-orange/10 border-evbd-orange">
+                <Card className="bg-lsvbd-orange/10 border-lsvbd-orange">
                   <CardContent className="p-6 text-center">
-                    <Phone className="h-8 w-8 text-evbd-blue mx-auto mb-3" />
+                    <Phone className="h-8 w-8 text-lsvbd-blue mx-auto mb-3" />
                     <h4 className="font-bold mb-2">Professional Installation Recommended</h4>
                     <p className="text-sm text-gray-600 mb-4">
                       For safety and warranty compliance, we recommend professional 
                       installation by certified technicians.
                     </p>
                     <a href="tel:1-844-888-7732">
-                      <Button className="bg-evbd-orange text-white hover:bg-orange-600">
+                      <Button className="bg-lsvbd-orange text-white hover:bg-orange-600">
                         Find Installer: 1-844-888-7732
                       </Button>
                     </a>
@@ -545,7 +545,7 @@ export default function BatteryGuide() {
         {/* Final CTA Section */}
         <section className="mt-16">
           <Card className="p-8 text-center bg-gradient-to-r from-evbd-blue to-evbd-green text-white">
-            <h3 className="text-3xl font-bold text-evbd-orange mb-4">
+            <h3 className="text-3xl font-bold text-lsvbd-orange mb-4">
               Ready to Choose Your TIGON Batteries?
             </h3>
             <p className="text-xl mb-6 text-blue-100">
@@ -554,12 +554,12 @@ export default function BatteryGuide() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-888-7732">
-                <Button size="lg" className="bg-evbd-orange text-white hover:bg-orange-600">
+                <Button size="lg" className="bg-lsvbd-orange text-white hover:bg-orange-600">
                   <Phone className="h-5 w-5 mr-2" />
                   Call TIGON Experts: 1-844-888-7732
                 </Button>
               </a>
-              <Button size="lg" variant="outline" className="bg-white text-evbd-blue hover:bg-gray-100" asChild>
+              <Button size="lg" variant="outline" className="bg-white text-lsvbd-blue hover:bg-gray-100" asChild>
                 <a href="/battery-selector">
                   <Zap className="h-5 w-5 mr-2" />
                   Use Battery Selector

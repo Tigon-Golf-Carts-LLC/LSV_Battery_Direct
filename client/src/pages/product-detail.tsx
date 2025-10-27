@@ -32,9 +32,9 @@ export default function ProductDetail() {
   // Set SEO metadata - must be called unconditionally (Rules of Hooks)
   const title = product ? product.name : error ? "Product Not Found" : "Loading...";
   const description = product 
-    ? `Buy ${product.name} - Premium ${product.technology} battery from EV Battery Direct. Professional grade battery solution for ${product.category}. Order now! Call 1-844-888-7732.`
+    ? `Buy ${product.name} - Premium ${product.technology} battery from LSV Battery Direct. Professional grade battery solution for ${product.category}. Order now! Call 1-844-888-7732.`
     : error 
-    ? "The battery you're looking for doesn't exist or may have been discontinued. Shop our complete catalog of Electric Vehicle Batteries direct. Call 1-844-888-7732."
+    ? "The battery you're looking for doesn't exist or may have been discontinued. Shop our complete catalog of Low Speed Vehicle Batteries direct. Call 1-844-888-7732."
     : "Loading product details...";
   
   useDocumentHead({
@@ -108,7 +108,7 @@ export default function ProductDetail() {
         <Header />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
           <Card className="p-12 text-center">
-            <h1 className="text-2xl font-bold text-evbd-orange mb-4">Product Not Found</h1>
+            <h1 className="text-2xl font-bold text-lsvbd-orange mb-4">Product Not Found</h1>
             <p className="text-gray-600 mb-6">
               The battery you're looking for doesn't exist or may have been discontinued.
             </p>
@@ -117,7 +117,7 @@ export default function ProductDetail() {
                 <Button>View All Products</Button>
               </Link>
               <a href="tel:1-844-888-7732">
-                <Button className="bg-evbd-orange text-white hover:bg-orange-600">
+                <Button className="bg-lsvbd-orange text-white hover:bg-orange-600">
                   <Phone className="h-4 w-4 mr-2" />
                   Call 1-844-888-7732
                 </Button>
@@ -141,11 +141,11 @@ export default function ProductDetail() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
           <div className="flex items-center gap-2 text-sm">
             <Link href="/products">
-              <span className="text-evbd-blue hover:underline cursor-pointer">Products</span>
+              <span className="text-lsvbd-blue hover:underline cursor-pointer">Products</span>
             </Link>
             <span className="text-gray-400">/</span>
             <Link href={`/products/${product.category.toLowerCase().replace(/[^a-z0-9]/g, '-')}`}>
-              <span className="text-evbd-blue hover:underline cursor-pointer">{product.category}</span>
+              <span className="text-lsvbd-blue hover:underline cursor-pointer">{product.category}</span>
             </Link>
             <span className="text-gray-400">/</span>
             <span className="text-gray-600">{product.name}</span>
@@ -172,7 +172,7 @@ export default function ProductDetail() {
                   alt={product.altText}
                   className="w-full h-96 object-contain bg-gray-50"
                 />
-                <Badge className="absolute top-4 left-4 bg-evbd-green text-white">
+                <Badge className="absolute top-4 left-4 bg-lsvbd-green text-white">
                   {product.inStock ? "In Stock" : "Out of Stock"}
                 </Badge>
                 <Badge className="absolute top-4 right-4 bg-white/90 text-gray-900">
@@ -186,12 +186,12 @@ export default function ProductDetail() {
           <div>
             <div className="mb-4">
               <Badge variant="outline" className="mb-2">{product.category}</Badge>
-              <h1 className="text-3xl font-bold text-evbd-orange mb-2">{product.name}</h1>
+              <h1 className="text-3xl font-bold text-lsvbd-orange mb-2">{product.name}</h1>
               <p className="text-xl text-gray-600">{product.technology}</p>
             </div>
 
             <div className="mb-6">
-              <div className="text-4xl font-bold text-evbd-orange mb-2">
+              <div className="text-4xl font-bold text-lsvbd-orange mb-2">
                 {product.price === "Call for Pricing" ? (
                   <span className="text-3xl">Call for Pricing</span>
                 ) : (
@@ -244,7 +244,7 @@ export default function ProductDetail() {
 
               <div className="flex flex-col sm:flex-row gap-3">
                 <Button 
-                  className="bg-evbd-orange text-white hover:bg-orange-600 flex-1"
+                  className="bg-lsvbd-orange text-white hover:bg-orange-600 flex-1"
                   onClick={() => addToCartMutation.mutate()}
                   disabled={!product.inStock || addToCartMutation.isPending || product.price === "Call for Pricing"}
                 >
@@ -255,7 +255,7 @@ export default function ProductDetail() {
                 <a href="tel:1-844-888-7732" className="flex-1">
                   <Button 
                     variant="outline" 
-                    className="w-full border-evbd-blue text-evbd-blue hover:bg-evbd-blue hover:text-white"
+                    className="w-full border-lsvbd-blue text-lsvbd-blue hover:bg-lsvbd-blue hover:text-white"
                   >
                     <Phone className="h-4 w-4 mr-2" />
                     Call Expert: 1-844-888-7732
@@ -267,15 +267,15 @@ export default function ProductDetail() {
             {/* Trust Indicators */}
             <div className="grid grid-cols-3 gap-4 text-center text-sm">
               <div className="flex flex-col items-center">
-                <CheckCircle className="h-6 w-6 text-evbd-blue mb-1" />
+                <CheckCircle className="h-6 w-6 text-lsvbd-blue mb-1" />
                 <span>Quality Guaranteed</span>
               </div>
               <div className="flex flex-col items-center">
-                <Truck className="h-6 w-6 text-evbd-blue mb-1" />
+                <Truck className="h-6 w-6 text-lsvbd-blue mb-1" />
                 <span>Fast Shipping</span>
               </div>
               <div className="flex flex-col items-center">
-                <Shield className="h-6 w-6 text-evbd-blue mb-1" />
+                <Shield className="h-6 w-6 text-lsvbd-blue mb-1" />
                 <span>Warranty Included</span>
               </div>
             </div>
@@ -350,7 +350,7 @@ export default function ProductDetail() {
                       <ul className="space-y-1">
                         {product.systemCompatibility.map((config, index) => (
                           <li key={index} className="flex items-center">
-                            <CheckCircle className="h-4 w-4 text-evbd-blue mr-2" />
+                            <CheckCircle className="h-4 w-4 text-lsvbd-blue mr-2" />
                             {config}
                           </li>
                         ))}
@@ -364,7 +364,7 @@ export default function ProductDetail() {
                       <ul className="space-y-1">
                         {product.applications.map((app, index) => (
                           <li key={index} className="flex items-center">
-                            <CheckCircle className="h-4 w-4 text-evbd-blue mr-2" />
+                            <CheckCircle className="h-4 w-4 text-lsvbd-blue mr-2" />
                             {app}
                           </li>
                         ))}
@@ -384,7 +384,7 @@ export default function ProductDetail() {
                   <ul className="space-y-3">
                     {product.features.map((feature, index) => (
                       <li key={index} className="flex items-start">
-                        <CheckCircle className="h-5 w-5 text-evbd-blue mr-3 mt-0.5 flex-shrink-0" />
+                        <CheckCircle className="h-5 w-5 text-lsvbd-blue mr-3 mt-0.5 flex-shrink-0" />
                         <span>{feature}</span>
                       </li>
                     ))}
@@ -402,26 +402,26 @@ export default function ProductDetail() {
                   <div className="space-y-6">
                     <div className="grid md:grid-cols-2 gap-6">
                       <div className="text-center p-6 border rounded-lg">
-                        <Phone className="h-8 w-8 text-evbd-blue mx-auto mb-3" />
+                        <Phone className="h-8 w-8 text-lsvbd-blue mx-auto mb-3" />
                         <h4 className="font-semibold mb-2">Expert Installation Help</h4>
                         <p className="text-sm text-gray-600 mb-3">
                           Get professional guidance for battery installation and setup.
                         </p>
                         <a href="tel:1-844-888-7732">
-                          <Button size="sm" className="bg-evbd-orange text-white hover:bg-orange-600">
+                          <Button size="sm" className="bg-lsvbd-orange text-white hover:bg-orange-600">
                             Call 1-844-888-7732
                           </Button>
                         </a>
                       </div>
                       
                       <div className="text-center p-6 border rounded-lg">
-                        <Wrench className="h-8 w-8 text-evbd-blue mx-auto mb-3" />
+                        <Wrench className="h-8 w-8 text-lsvbd-blue mx-auto mb-3" />
                         <h4 className="font-semibold mb-2">Professional Installation</h4>
                         <p className="text-sm text-gray-600 mb-3">
                           Connect with certified installers in your area.
                         </p>
                         <a href="tel:1-844-888-7732">
-                          <Button size="sm" variant="outline" className="border-evbd-blue text-evbd-blue">
+                          <Button size="sm" variant="outline" className="border-lsvbd-blue text-lsvbd-blue">
                             Find Installer
                           </Button>
                         </a>
@@ -447,7 +447,7 @@ export default function ProductDetail() {
         {/* Related Products */}
         {relatedProducts.length > 0 && (
           <section className="mt-16">
-            <h2 className="text-2xl font-bold text-evbd-orange mb-8">Related TIGON Batteries</h2>
+            <h2 className="text-2xl font-bold text-lsvbd-orange mb-8">Related TIGON Batteries</h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
               {relatedProducts.map((relatedProduct) => (
                 <ProductCard key={relatedProduct.id} product={relatedProduct} />
@@ -458,8 +458,8 @@ export default function ProductDetail() {
 
         {/* Final CTA */}
         <section className="mt-16">
-          <Card className="p-8 text-center bg-evbd-blue text-white">
-            <h3 className="text-2xl font-bold text-evbd-orange mb-4">
+          <Card className="p-8 text-center bg-lsvbd-blue text-white">
+            <h3 className="text-2xl font-bold text-lsvbd-orange mb-4">
               Questions About This TIGON Battery?
             </h3>
             <p className="mb-6 text-blue-100">
@@ -467,7 +467,7 @@ export default function ProductDetail() {
               and technical questions about {product.name}.
             </p>
             <a href="tel:1-844-888-7732">
-              <Button size="lg" className="bg-evbd-orange text-white hover:bg-orange-600">
+              <Button size="lg" className="bg-lsvbd-orange text-white hover:bg-orange-600">
                 <Phone className="h-5 w-5 mr-2" />
                 Call TIGON Experts: 1-844-888-7732
               </Button>

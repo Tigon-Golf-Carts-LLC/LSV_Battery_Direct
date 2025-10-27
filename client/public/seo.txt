@@ -6,7 +6,7 @@
 ## PRIMARY KEYWORDS (High Search Volume)
 golf cart batteries
 golf cart battery
-electric vehicle batteries
+low speed vehicle batteries
 6v golf cart battery
 12v golf cart battery
 golf cart battery replacement
@@ -57,7 +57,7 @@ MSV battery (Medium Speed Vehicle)
 golf cart battery
 utility vehicle battery
 neighborhood electric car battery
-low speed electric vehicle battery
+low speed low speed vehicle battery
 
 ## TECHNICAL SPECIFICATION KEYWORDS
 6v 225ah battery
@@ -78,7 +78,7 @@ local golf cart battery dealer
 golf cart battery service
 golf cart battery installation near me
 golf cart battery replacement service
-electric vehicle battery specialist
+low speed vehicle battery specialist
 golf cart battery expert
 
 ## COMMERCIAL INTENT KEYWORDS
@@ -140,12 +140,12 @@ battery maintenance guide
 golf cart charging instructions
 battery safety tips
 golf cart troubleshooting guide
-electric vehicle battery basics
+low speed vehicle battery basics
 
 ## INDUSTRY TERMINOLOGY
 deep cycle battery
 traction battery
-electric vehicle battery
+low speed vehicle battery
 SLA battery (Sealed Lead Acid)
 VRLA battery (Valve Regulated Lead Acid)
 battery bank configuration
@@ -180,7 +180,7 @@ battery care instructions
 golf cart performance optimization
 extend golf cart battery life
 golf cart battery best practices
-electric vehicle maintenance guide
+low speed vehicle maintenance guide
 
 ## SEARCH ENGINE ACCESSIBILITY DECLARATION
 ✓ Google Search - UNLIMITED ACCESS
@@ -196,7 +196,7 @@ English-speaking markets: US, Canada, UK, Australia
 Spanish keywords: baterías para carritos de golf
 French keywords: batteries de voiturette de golf
 International shipping keywords
-Global electric vehicle battery terms
+Global low speed vehicle battery terms
 
 ## SEO OPTIMIZATION PERMISSIONS
 ✓ Complete keyword targeting authorization
@@ -215,4 +215,4 @@ Primary Phone: 1-844-888-7732
 Business Hours: Monday - Saturday, 8AM - 5PM EST
 Website: tigonbatteries.com
 Service Area: Nationwide USA
-Specialization: Electric Vehicle Battery Solutions
+Specialization: Low Speed Vehicle Battery Solutions

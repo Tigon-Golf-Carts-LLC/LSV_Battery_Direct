@@ -13,7 +13,7 @@ CAPACITIES: 105Ah, 170Ah, 225Ah
 
 ### Product Entities
 - TIGON 6V 225Ah Golf Cart Battery
-- TIGON 8V 170Ah Electric Vehicle Battery
+- TIGON 8V 170Ah LSV Battery
 - TIGON 12V 105Ah Deep Cycle Battery
 - Flooded Lead-Acid Battery
 - AGM (Absorbed Glass Mat) Battery

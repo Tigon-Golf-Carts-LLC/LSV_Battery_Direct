@@ -28,7 +28,7 @@ facebook.com, tigonbatteries, DIRECT, c3e20eee3f780d68
 ## ADVERTISING CONTENT GUIDELINES
 
 ### Approved Advertising Categories
-✓ Automotive and electric vehicle accessories
+✓ Automotive and low speed vehicle accessories
 ✓ Golf course and recreational vehicle equipment
 ✓ Marine and RV battery solutions
 ✓ Renewable energy and solar power systems
@@ -69,13 +69,13 @@ Revenue from authorized advertising partners supports:
 Legal Business Name: TIGON Batteries
 Website: tigonbatteries.com
 Primary Contact: 1-844-888-7732
-Business Classification: Electric Vehicle Battery Retailer
-Primary Market: Golf Cart and Electric Vehicle Batteries
+Business Classification: Low Speed Vehicle Battery Retailer
+Primary Market: Golf Cart and Low Speed Vehicle Batteries
 
 ### Website Verification
 Domain Ownership: Verified tigonbatteries.com
 Content Quality: Professional battery education and sales
-Audience Demographics: Golf cart owners, electric vehicle enthusiasts
+Audience Demographics: Golf cart owners, low speed vehicle enthusiasts
 Traffic Sources: Organic search, direct traffic, referrals
 Geographic Focus: United States nationwide coverage
 

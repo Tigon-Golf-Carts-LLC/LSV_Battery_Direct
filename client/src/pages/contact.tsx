@@ -33,8 +33,8 @@ type QuoteFormData = z.infer<typeof quoteFormSchema>;
 export default function Contact() {
   // Set SEO metadata
   useDocumentHead({
-    title: "Contact EV Battery Direct - Buy Electric Vehicle Batteries Direct",
-    description: "Order Golf Cart Batteries, LSV, NEV & MSV solutions from EV Battery Direct specialists. Get expert buying advice on 96+ battery configurations. Call 1-844-888-7732 to buy now!",
+    title: "Contact LSV Battery Direct - Buy Low Speed Vehicle Batteries Direct",
+    description: "Order Golf Cart Batteries, LSV, NEV & MSV solutions from LSV Battery Direct specialists. Get expert buying advice on 96+ battery configurations. Call 1-844-888-7732 to buy now!",
     ogImage: "/og/logo.png",
     ogImageWidth: 512,
     ogImageHeight: 512
@@ -65,7 +65,7 @@ export default function Contact() {
       setFormSubmitted(true);
       toast({
         title: "Quote request submitted!",
-        description: "Our EV Battery Direct experts will contact you within 24 hours to help you buy!",
+        description: "Our LSV Battery Direct experts will contact you within 24 hours to help you buy!",
       });
     },
     onError: () => {
@@ -85,7 +85,7 @@ export default function Contact() {
     {
       icon: Phone,
       title: "Call to Order Now",
-      description: "Speak directly with EV Battery Direct specialists to purchase",
+      description: "Speak directly with LSV Battery Direct specialists to purchase",
       contact: "1-844-888-7732",
       link: "tel:1-844-888-7732",
       hours: "Monday - Friday: 8AM - 6PM EST",
@@ -102,7 +102,7 @@ export default function Contact() {
     {
       icon: MessageSquare,
       title: "Live Chat",
-      description: "Get instant answers to buy Electric Vehicle Batteries",
+      description: "Get instant answers to buy Low Speed Vehicle Batteries",
       contact: "Available on website",
       link: "#",
       hours: "Monday - Friday: 8AM - 6PM EST"
@@ -138,7 +138,7 @@ export default function Contact() {
       <section className="bg-white border-b">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <div className="text-center">
-            <h1 className="text-4xl lg:text-5xl font-bold text-evbd-orange mb-6">
+            <h1 className="text-4xl lg:text-5xl font-bold text-lsvbd-orange mb-6">
               Contact TIGON Battery Experts
             </h1>
             <p className="text-xl text-gray-600 max-w-4xl mx-auto mb-8">
@@ -147,7 +147,7 @@ export default function Contact() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-888-7732">
-                <Button size="lg" className="bg-evbd-orange text-white px-8 py-4 text-lg hover:bg-orange-600">
+                <Button size="lg" className="bg-lsvbd-orange text-white px-8 py-4 text-lg hover:bg-orange-600">
                   <Phone className="h-5 w-5 mr-2" />
                   Call Now: 1-844-888-7732
                 </Button>
@@ -164,7 +164,7 @@ export default function Contact() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         {/* Contact Methods */}
         <section className="mb-16">
-          <h2 className="text-3xl font-bold text-evbd-orange text-center mb-12">
+          <h2 className="text-3xl font-bold text-lsvbd-orange text-center mb-12">
             Get in Touch with TIGON Batteries
           </h2>
           
@@ -175,20 +175,20 @@ export default function Contact() {
                 <Card key={index} className={`text-center ${method.primary ? 'ring-2 ring-evbd-orange' : ''}`}>
                   <CardContent className="p-6">
                     {method.primary && (
-                      <Badge className="mb-4 bg-evbd-orange text-white">Recommended</Badge>
+                      <Badge className="mb-4 bg-lsvbd-orange text-white">Recommended</Badge>
                     )}
                     <div className={`w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 ${
-                      method.primary ? 'bg-evbd-orange/10' : 'bg-evbd-blue/10'
+                      method.primary ? 'bg-lsvbd-orange/10' : 'bg-lsvbd-blue/10'
                     }`}>
-                      <Icon className="h-8 w-8 text-evbd-blue" />
+                      <Icon className="h-8 w-8 text-lsvbd-blue" />
                     </div>
-                    <h3 className="text-xl font-bold text-evbd-orange mb-2">{method.title}</h3>
+                    <h3 className="text-xl font-bold text-lsvbd-orange mb-2">{method.title}</h3>
                     <p className="text-gray-600 mb-4">{method.description}</p>
                     <div className="mb-2">
                       <a 
                         href={method.link} 
                         className={`font-semibold text-lg ${
-                          method.primary ? 'text-evbd-orange hover:text-orange-600' : 'text-evbd-blue hover:text-blue-700'
+                          method.primary ? 'text-lsvbd-orange hover:text-orange-600' : 'text-lsvbd-blue hover:text-blue-700'
                         }`}
                       >
                         {method.contact}
@@ -206,7 +206,7 @@ export default function Contact() {
         <section className="mb-16">
           <div className="grid lg:grid-cols-2 gap-12">
             <div>
-              <h2 className="text-3xl font-bold text-evbd-orange mb-6">
+              <h2 className="text-3xl font-bold text-lsvbd-orange mb-6">
                 Request a Custom Battery Quote
               </h2>
               <p className="text-lg text-gray-600 mb-8">
@@ -216,30 +216,30 @@ export default function Contact() {
 
               <div className="space-y-4">
                 <div className="flex items-center">
-                  <CheckCircle className="h-5 w-5 text-evbd-blue mr-3" />
+                  <CheckCircle className="h-5 w-5 text-lsvbd-blue mr-3" />
                   <span className="text-gray-700">Expert consultation included</span>
                 </div>
                 <div className="flex items-center">
-                  <CheckCircle className="h-5 w-5 text-evbd-blue mr-3" />
+                  <CheckCircle className="h-5 w-5 text-lsvbd-blue mr-3" />
                   <span className="text-gray-700">Competitive pricing guarantee</span>
                 </div>
                 <div className="flex items-center">
-                  <CheckCircle className="h-5 w-5 text-evbd-blue mr-3" />
+                  <CheckCircle className="h-5 w-5 text-lsvbd-blue mr-3" />
                   <span className="text-gray-700">Professional installation available</span>
                 </div>
                 <div className="flex items-center">
-                  <CheckCircle className="h-5 w-5 text-evbd-blue mr-3" />
+                  <CheckCircle className="h-5 w-5 text-lsvbd-blue mr-3" />
                   <span className="text-gray-700">24-hour response guarantee</span>
                 </div>
               </div>
 
-              <Card className="mt-8 p-4 bg-evbd-blue text-white">
+              <Card className="mt-8 p-4 bg-lsvbd-blue text-white">
                 <h4 className="font-bold mb-2">Prefer to Talk? Call Us Now!</h4>
                 <p className="text-blue-100 mb-3">
                   Or call us directly at 1-844-888-7732 for immediate assistance.
                 </p>
                 <a href="tel:1-844-888-7732">
-                  <Button className="bg-evbd-orange text-white hover:bg-orange-600">
+                  <Button className="bg-lsvbd-orange text-white hover:bg-orange-600">
                     <Phone className="h-4 w-4 mr-2" />
                     Call 1-844-888-7732
                   </Button>
@@ -249,9 +249,9 @@ export default function Contact() {
 
             <div>
               {formSubmitted ? (
-                <Card className="p-8 text-center bg-evbd-green/5 border-evbd-green">
-                  <CheckCircle className="h-16 w-16 text-evbd-blue mx-auto mb-4" />
-                  <h3 className="text-2xl font-bold text-evbd-orange mb-4">
+                <Card className="p-8 text-center bg-lsvbd-green/5 border-lsvbd-green">
+                  <CheckCircle className="h-16 w-16 text-lsvbd-blue mx-auto mb-4" />
+                  <h3 className="text-2xl font-bold text-lsvbd-orange mb-4">
                     Quote Request Submitted Successfully!
                   </h3>
                   <p className="text-gray-600 mb-6">
@@ -260,13 +260,13 @@ export default function Contact() {
                   </p>
                   <div className="space-y-4">
                     <div className="flex items-center justify-center">
-                      <Clock className="h-5 w-5 text-evbd-blue mr-2" />
+                      <Clock className="h-5 w-5 text-lsvbd-blue mr-2" />
                       <span className="text-gray-700">Expected response: Within 24 hours</span>
                     </div>
                     <div className="pt-4">
                       <p className="text-sm text-gray-600 mb-3">Need immediate assistance?</p>
                       <a href="tel:1-844-888-7732">
-                        <Button className="bg-evbd-orange text-white hover:bg-orange-600">
+                        <Button className="bg-lsvbd-orange text-white hover:bg-orange-600">
                           <Phone className="h-4 w-4 mr-2" />
                           Call 1-844-888-7732
                         </Button>
@@ -428,7 +428,7 @@ export default function Contact() {
 
                         <Button 
                           type="submit" 
-                          className="w-full bg-evbd-orange text-white hover:bg-orange-600"
+                          className="w-full bg-lsvbd-orange text-white hover:bg-orange-600"
                           disabled={submitQuoteMutation.isPending}
                         >
                           {submitQuoteMutation.isPending ? "Submitting..." : "Request Quote"}
@@ -436,7 +436,7 @@ export default function Contact() {
 
                         <p className="text-center text-sm text-gray-600">
                           Or call us directly at{" "}
-                          <a href="tel:1-844-888-7732" className="text-evbd-blue font-semibold">
+                          <a href="tel:1-844-888-7732" className="text-lsvbd-blue font-semibold">
                             1-844-888-7732
                           </a>
                         </p>
@@ -451,7 +451,7 @@ export default function Contact() {
 
         {/* Support Areas */}
         <section className="mb-16">
-          <h2 className="text-3xl font-bold text-evbd-orange text-center mb-12">
+          <h2 className="text-3xl font-bold text-lsvbd-orange text-center mb-12">
             How Our TIGON Battery Experts Can Help
           </h2>
           
@@ -461,15 +461,15 @@ export default function Contact() {
               return (
                 <Card key={index}>
                   <CardContent className="p-6">
-                    <div className="bg-evbd-blue/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                      <Icon className="h-8 w-8 text-evbd-blue" />
+                    <div className="bg-lsvbd-blue/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                      <Icon className="h-8 w-8 text-lsvbd-blue" />
                     </div>
-                    <h3 className="text-xl font-bold text-evbd-orange text-center mb-3">{area.title}</h3>
+                    <h3 className="text-xl font-bold text-lsvbd-orange text-center mb-3">{area.title}</h3>
                     <p className="text-gray-600 text-center mb-4">{area.description}</p>
                     <ul className="space-y-2">
                       {area.areas.map((item, idx) => (
                         <li key={idx} className="flex items-center text-sm">
-                          <CheckCircle className="h-4 w-4 text-evbd-blue mr-2 flex-shrink-0" />
+                          <CheckCircle className="h-4 w-4 text-lsvbd-blue mr-2 flex-shrink-0" />
                           {item}
                         </li>
                       ))}
@@ -487,7 +487,7 @@ export default function Contact() {
             <Card>
               <CardHeader>
                 <CardTitle className="flex items-center">
-                  <Clock className="h-5 w-5 mr-2 text-evbd-blue" />
+                  <Clock className="h-5 w-5 mr-2 text-lsvbd-blue" />
                   Business Hours
                 </CardTitle>
               </CardHeader>
@@ -506,11 +506,11 @@ export default function Contact() {
                     <span className="text-gray-600">Emergency Support Only</span>
                   </div>
                 </div>
-                <div className="mt-6 p-4 bg-evbd-green/10 rounded-lg">
+                <div className="mt-6 p-4 bg-lsvbd-green/10 rounded-lg">
                   <p className="text-sm text-gray-700">
                     <strong>Emergency Support:</strong> For critical battery failures, 
                     call our emergency line at{" "}
-                    <a href="tel:1-844-888-7732" className="text-evbd-blue font-semibold">
+                    <a href="tel:1-844-888-7732" className="text-lsvbd-blue font-semibold">
                       1-844-888-7732
                     </a>
                   </p>
@@ -521,7 +521,7 @@ export default function Contact() {
             <Card>
               <CardHeader>
                 <CardTitle className="flex items-center">
-                  <MapPin className="h-5 w-5 mr-2 text-evbd-blue" />
+                  <MapPin className="h-5 w-5 mr-2 text-lsvbd-blue" />
                   Service Areas
                 </CardTitle>
               </CardHeader>
@@ -556,8 +556,8 @@ export default function Contact() {
 
         {/* Final CTA */}
         <section>
-          <Card className="p-8 text-center bg-evbd-blue text-white">
-            <h3 className="text-3xl font-bold text-evbd-orange mb-4">
+          <Card className="p-8 text-center bg-lsvbd-blue text-white">
+            <h3 className="text-3xl font-bold text-lsvbd-orange mb-4">
               Ready to Get Started with TIGON Batteries?
             </h3>
             <p className="text-xl mb-6 text-blue-100">
@@ -566,12 +566,12 @@ export default function Contact() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-888-7732">
-                <Button size="lg" className="bg-evbd-orange text-white hover:bg-orange-600">
+                <Button size="lg" className="bg-lsvbd-orange text-white hover:bg-orange-600">
                   <Phone className="h-5 w-5 mr-2" />
                   Call TIGON Experts: 1-844-888-7732
                 </Button>
               </a>
-              <Button size="lg" variant="outline" className="bg-white text-evbd-blue hover:bg-gray-100">
+              <Button size="lg" variant="outline" className="bg-white text-lsvbd-blue hover:bg-gray-100">
                 <MessageSquare className="h-5 w-5 mr-2" />
                 Start Live Chat
               </Button>

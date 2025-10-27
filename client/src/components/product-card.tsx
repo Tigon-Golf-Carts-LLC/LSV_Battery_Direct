@@ -50,7 +50,7 @@ export default function ProductCard({ product, showBestSeller = false }: Product
   const specs = safeGetSpecs(product);
 
   return (
-    <Card className="card-hover overflow-hidden border-2 border-transparent hover:border-evbd-blue">
+    <Card className="card-hover overflow-hidden border-2 border-transparent hover:border-lsvbd-blue">
       <div className="relative">
         <img 
           src="/attached_assets/TIGON BATTERIES TRANS BG_1755534409586.png" 
@@ -58,7 +58,7 @@ export default function ProductCard({ product, showBestSeller = false }: Product
           className="w-full h-48 object-contain bg-gray-50" 
         />
         {showBestSeller && (
-          <Badge className="absolute top-4 left-4 bg-evbd-green text-white">
+          <Badge className="absolute top-4 left-4 bg-lsvbd-green text-white">
             Best Seller
           </Badge>
         )}
@@ -68,7 +68,7 @@ export default function ProductCard({ product, showBestSeller = false }: Product
       </div>
       
       <CardContent className="p-6">
-        <h3 className="text-lg font-bold text-evbd-orange mb-2">{product.name}</h3>
+        <h3 className="text-lg font-bold text-lsvbd-orange mb-2">{product.name}</h3>
         <p className="text-gray-600 mb-3">{product.technology}</p>
         
         <div className="mb-4 space-y-1">
@@ -87,21 +87,21 @@ export default function ProductCard({ product, showBestSeller = false }: Product
         </div>
 
         <div className="flex items-center justify-between mb-4">
-          <div className="text-2xl font-bold text-evbd-orange">
+          <div className="text-2xl font-bold text-lsvbd-orange">
             {product.price === "Call for Pricing" ? (
               <span className="text-lg">Call for Pricing</span>
             ) : (
               `$${product.price}`
             )}
           </div>
-          <Badge variant={product.inStock ? "default" : "destructive"} className="bg-evbd-green">
+          <Badge variant={product.inStock ? "default" : "destructive"} className="bg-lsvbd-green">
             {product.inStock ? "In Stock" : "Out of Stock"}
           </Badge>
         </div>
 
         <div className="space-y-2">
           <Button 
-            className="w-full bg-evbd-orange text-white hover:bg-orange-600"
+            className="w-full bg-lsvbd-orange text-white hover:bg-orange-600"
             onClick={() => addToCartMutation.mutate(product.id)}
             disabled={!product.inStock || addToCartMutation.isPending || product.price === "Call for Pricing"}
           >
@@ -118,7 +118,7 @@ export default function ProductCard({ product, showBestSeller = false }: Product
             <a href="tel:1-844-888-7732" className="flex-1">
               <Button 
                 variant="outline" 
-                className="w-full border-evbd-blue text-evbd-blue hover:bg-evbd-blue hover:text-white px-3 py-2"
+                className="w-full border-lsvbd-blue text-lsvbd-blue hover:bg-lsvbd-blue hover:text-white px-3 py-2"
               >
                 <Phone className="h-4 w-4 mr-1" />
                 Call Expert

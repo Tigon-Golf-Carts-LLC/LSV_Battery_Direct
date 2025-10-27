@@ -17,7 +17,7 @@ export default function ProductComparison({ products, onRemoveProduct, onAddToCa
     return (
       <Card className="p-12 text-center">
         <h3 className="text-lg font-semibold text-gray-900 mb-2">No Products to Compare</h3>
-        <p className="text-gray-600">Add products to start comparing Electric Vehicle Battery specifications and buy direct.</p>
+        <p className="text-gray-600">Add products to start comparing low speed vehicle battery specifications and buy direct.</p>
       </Card>
     );
   }
@@ -56,14 +56,14 @@ export default function ProductComparison({ products, onRemoveProduct, onAddToCa
               <h4 className="font-semibold text-sm mb-2">{product.name}</h4>
               <Badge variant="outline" className="mb-2">{product.technology}</Badge>
               
-              <div className="text-lg font-bold text-evbd-blue mb-3">
+              <div className="text-lg font-bold text-lsvbd-blue mb-3">
                 {formatPrice(product.price)}
               </div>
               
               <div className="space-y-2">
                 <Button 
                   size="sm" 
-                  className="w-full bg-evbd-orange text-white hover:bg-orange-600"
+                  className="w-full bg-lsvbd-orange text-white hover:bg-orange-600"
                   onClick={() => onAddToCart(product.id)}
                 >
                   <ShoppingCart className="h-3 w-3 mr-1" />
@@ -73,7 +73,7 @@ export default function ProductComparison({ products, onRemoveProduct, onAddToCa
                   <Button 
                     size="sm" 
                     variant="outline" 
-                    className="w-full border-evbd-blue text-evbd-blue hover:bg-evbd-blue hover:text-white"
+                    className="w-full border-lsvbd-blue text-lsvbd-blue hover:bg-lsvbd-blue hover:text-white"
                   >
                     <Phone className="h-3 w-3 mr-1" />
                     Call Expert
@@ -109,7 +109,7 @@ export default function ProductComparison({ products, onRemoveProduct, onAddToCa
                   <TableCell className="font-medium">Price</TableCell>
                   {products.map((product) => (
                     <TableCell key={product.id} className="text-center">
-                      <span className="font-bold text-evbd-blue">{formatPrice(product.price)}</span>
+                      <span className="font-bold text-lsvbd-blue">{formatPrice(product.price)}</span>
                     </TableCell>
                   ))}
                 </TableRow>
@@ -182,7 +182,7 @@ export default function ProductComparison({ products, onRemoveProduct, onAddToCa
                   {products.map((product) => (
                     <TableCell key={product.id} className="text-center">
                       {product.inStock ? (
-                        <Badge className="bg-evbd-green text-white">
+                        <Badge className="bg-lsvbd-green text-white">
                           <CheckCircle className="h-3 w-3 mr-1" />
                           In Stock
                         </Badge>
@@ -216,7 +216,7 @@ export default function ProductComparison({ products, onRemoveProduct, onAddToCa
                   <ul className="space-y-1">
                     {product.features.map((feature, index) => (
                       <li key={index} className="flex items-start text-xs">
-                        <CheckCircle className="h-3 w-3 text-evbd-blue mr-2 mt-0.5 flex-shrink-0" />
+                        <CheckCircle className="h-3 w-3 text-lsvbd-blue mr-2 mt-0.5 flex-shrink-0" />
                         <span>{feature}</span>
                       </li>
                     ))}
@@ -243,7 +243,7 @@ export default function ProductComparison({ products, onRemoveProduct, onAddToCa
                   <ul className="text-xs space-y-1">
                     {product.systemCompatibility.map((config, index) => (
                       <li key={index} className="flex items-center">
-                        <CheckCircle className="h-3 w-3 text-evbd-blue mr-2" />
+                        <CheckCircle className="h-3 w-3 text-lsvbd-blue mr-2" />
                         {config}
                       </li>
                     ))}
@@ -254,7 +254,7 @@ export default function ProductComparison({ products, onRemoveProduct, onAddToCa
                   <ul className="text-xs space-y-1">
                     {product.applications.map((app, index) => (
                       <li key={index} className="flex items-center">
-                        <CheckCircle className="h-3 w-3 text-evbd-blue mr-2" />
+                        <CheckCircle className="h-3 w-3 text-lsvbd-blue mr-2" />
                         {app}
                       </li>
                     ))}
@@ -267,9 +267,9 @@ export default function ProductComparison({ products, onRemoveProduct, onAddToCa
       </Card>
 
       {/* Action Section */}
-      <Card className="bg-evbd-blue text-white">
+      <Card className="bg-lsvbd-blue text-white">
         <CardContent className="p-6 text-center">
-          <h3 className="text-xl font-bold text-evbd-orange mb-4">
+          <h3 className="text-xl font-bold text-lsvbd-orange mb-4">
             Need Help Choosing Between These TIGON Batteries?
           </h3>
           <p className="mb-6 text-blue-100">
@@ -278,12 +278,12 @@ export default function ProductComparison({ products, onRemoveProduct, onAddToCa
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="tel:1-844-888-7732">
-              <Button size="lg" className="bg-evbd-orange text-white hover:bg-orange-600">
+              <Button size="lg" className="bg-lsvbd-orange text-white hover:bg-orange-600">
                 <Phone className="h-5 w-5 mr-2" />
                 Call TIGON Experts: 1-844-888-7732
               </Button>
             </a>
-            <Button size="lg" variant="outline" className="bg-white text-evbd-blue hover:bg-gray-100">
+            <Button size="lg" variant="outline" className="bg-white text-lsvbd-blue hover:bg-gray-100">
               <ShoppingCart className="h-5 w-5 mr-2" />
               Add All to Cart
             </Button>

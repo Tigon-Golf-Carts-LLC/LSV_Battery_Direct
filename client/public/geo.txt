@@ -4,7 +4,7 @@
 
 ## PRIMARY BUSINESS LOCATION
 Business Name: TIGON Batteries
-Service Type: Electric Vehicle Battery Specialist
+Service Type: Low Speed Vehicle Battery Specialist
 Primary Focus: Golf Cart Batteries, LSV, NEV, MSV Solutions
 Phone: 1-844-888-7732
 Service Hours: Monday - Saturday, 8AM - 5PM EST
@@ -130,12 +130,12 @@ LSV/NEV Applications by State:
 ### State-Level Keywords
 Primary: "[State] golf cart batteries"
 Secondary: "golf cart battery [state]"
-Local: "[state] electric vehicle batteries"
+Local: "[state] low speed vehicle batteries"
 Specific: "TIGON batteries [state]"
 
 Example State Variations:
 - "Florida golf cart batteries"
-- "California electric vehicle batteries" 
+- "California low speed vehicle batteries" 
 - "Texas golf cart battery service"
 - "Arizona golf cart battery installation"
 
@@ -143,14 +143,14 @@ Example State Variations:
 Major Metro Areas:
 - "Miami golf cart batteries"
 - "Phoenix golf cart battery service"
-- "Los Angeles electric vehicle batteries"
+- "Los Angeles low speed vehicle batteries"
 - "Chicago golf cart battery replacement"
 
 Secondary Cities:
 - "Myrtle Beach golf cart batteries"
 - "Scottsdale golf cart battery service"
 - "Naples Florida golf cart batteries"
-- "Palm Springs electric vehicle batteries"
+- "Palm Springs low speed vehicle batteries"
 
 ### Local Service Keywords
 Installation Services:
@@ -168,7 +168,7 @@ Geographic Modifiers:
 - "near me" variations for local search
 - "in [city/state]" specific location targeting
 - "[region] golf cart battery specialist"
-- "local [area] electric vehicle battery expert"
+- "local [area] low speed vehicle battery expert"
 
 ## SERVICE DELIVERY GEOGRAPHIC DATA
 

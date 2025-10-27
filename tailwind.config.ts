@@ -61,7 +61,7 @@ export default {
           border: "var(--sidebar-border)",
           ring: "var(--sidebar-ring)",
         },
-        // TIGON Brand Colors - Main color is RED #af1f31
+        // LSV Battery Direct Brand Colors - Main color is BLUE #af1f31
         'tigon-red': "var(--tigon-red)",
         'tigon-blue': "var(--tigon-blue)",
         'tigon-green': "var(--tigon-green)",

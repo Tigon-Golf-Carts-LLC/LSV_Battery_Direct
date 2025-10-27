@@ -52,11 +52,11 @@
   --tracking-normal: 0em;
   --spacing: 0.25rem;
   
-  /* EV Battery Direct Brand Colors - Main color is BLUE #3f4895 */
-  --evbd-blue: hsl(234, 41%, 42%);
-  --evbd-electric: hsl(234, 41%, 42%);
-  --evbd-green: hsl(91, 47%, 49%);
-  --evbd-orange: hsl(20, 80%, 56%);
+  /* LSV Battery Direct Brand Colors - Main color is BLUE #3f4895 */
+  --lsvbd-blue: hsl(234, 41%, 42%);
+  --lsvbd-electric: hsl(234, 41%, 42%);
+  --lsvbd-green: hsl(91, 47%, 49%);
+  --lsvbd-orange: hsl(20, 80%, 56%);
 }
 
 .dark {
@@ -140,13 +140,13 @@
   }
 }
 
-/* Custom EV Battery Direct Styles */
+/* Custom LSV Battery Direct Styles */
 .hero-gradient {
-  background: linear-gradient(135deg, var(--evbd-blue) 0%, var(--evbd-blue) 50%, var(--evbd-green) 100%);
+  background: linear-gradient(135deg, var(--lsvbd-blue) 0%, var(--lsvbd-blue) 50%, var(--lsvbd-green) 100%);
 }
 
 .battery-selector-active {
-  background: linear-gradient(135deg, var(--evbd-blue) 0%, var(--evbd-blue) 100%);
+  background: linear-gradient(135deg, var(--lsvbd-blue) 0%, var(--lsvbd-blue) 100%);
   color: white;
 }
 
@@ -179,138 +179,138 @@ button, a, input, select, textarea {
   min-width: 44px;
 }
 
-.text-evbd-blue {
-  color: var(--evbd-blue);
+.text-lsvbd-blue {
+  color: var(--lsvbd-blue);
 }
 
-.text-evbd-electric {
-  color: var(--evbd-electric);
+.text-lsvbd-electric {
+  color: var(--lsvbd-electric);
 }
 
-.text-evbd-green {
-  color: var(--evbd-green);
+.text-lsvbd-green {
+  color: var(--lsvbd-green);
 }
 
-.text-evbd-orange {
-  color: var(--evbd-orange);
+.text-lsvbd-orange {
+  color: var(--lsvbd-orange);
 }
 
-.bg-evbd-blue {
-  background-color: var(--evbd-blue);
+.bg-lsvbd-blue {
+  background-color: var(--lsvbd-blue);
 }
 
-.bg-evbd-electric {
-  background-color: var(--evbd-electric);
+.bg-lsvbd-electric {
+  background-color: var(--lsvbd-electric);
 }
 
-.bg-evbd-green {
-  background-color: var(--evbd-green);
+.bg-lsvbd-green {
+  background-color: var(--lsvbd-green);
 }
 
-.bg-evbd-orange {
-  background-color: var(--evbd-orange);
+.bg-lsvbd-orange {
+  background-color: var(--lsvbd-orange);
 }
 
-.border-evbd-blue {
-  border-color: var(--evbd-blue);
+.border-lsvbd-blue {
+  border-color: var(--lsvbd-blue);
 }
 
-.border-evbd-green {
-  border-color: var(--evbd-green);
+.border-lsvbd-green {
+  border-color: var(--lsvbd-green);
 }
 
-.border-evbd-orange {
-  border-color: var(--evbd-orange);
+.border-lsvbd-orange {
+  border-color: var(--lsvbd-orange);
 }
 
-.hover\:bg-evbd-blue:hover {
-  background-color: var(--evbd-blue);
+.hover\:bg-lsvbd-blue:hover {
+  background-color: var(--lsvbd-blue);
 }
 
-.hover\:bg-evbd-green:hover {
-  background-color: var(--evbd-green);
+.hover\:bg-lsvbd-green:hover {
+  background-color: var(--lsvbd-green);
 }
 
-.hover\:bg-evbd-orange:hover {
-  background-color: var(--evbd-orange);
+.hover\:bg-lsvbd-orange:hover {
+  background-color: var(--lsvbd-orange);
 }
 
-.hover\:text-evbd-blue:hover {
-  color: var(--evbd-blue);
+.hover\:text-lsvbd-blue:hover {
+  color: var(--lsvbd-blue);
 }
 
-.hover\:text-evbd-electric:hover {
-  color: var(--evbd-electric);
+.hover\:text-lsvbd-electric:hover {
+  color: var(--lsvbd-electric);
 }
 
-.hover\:text-evbd-green:hover {
-  color: var(--evbd-green);
+.hover\:text-lsvbd-green:hover {
+  color: var(--lsvbd-green);
 }
 
-.hover\:text-evbd-orange:hover {
-  color: var(--evbd-orange);
+.hover\:text-lsvbd-orange:hover {
+  color: var(--lsvbd-orange);
 }
 
 .text-tigon-red {
-  color: var(--evbd-blue);
+  color: var(--lsvbd-blue);
 }
 
 .text-tigon-blue {
-  color: var(--evbd-blue);
+  color: var(--lsvbd-blue);
 }
 
 .text-tigon-green {
-  color: var(--evbd-green);
+  color: var(--lsvbd-green);
 }
 
 .text-tigon-orange {
-  color: var(--evbd-orange);
+  color: var(--lsvbd-orange);
 }
 
 .bg-tigon-red {
-  background-color: var(--evbd-blue);
+  background-color: var(--lsvbd-blue);
 }
 
 .bg-tigon-blue {
-  background-color: var(--evbd-blue);
+  background-color: var(--lsvbd-blue);
 }
 
 .bg-tigon-green {
-  background-color: var(--evbd-green);
+  background-color: var(--lsvbd-green);
 }
 
 .bg-tigon-orange {
-  background-color: var(--evbd-orange);
+  background-color: var(--lsvbd-orange);
 }
 
 .border-tigon-red {
-  border-color: var(--evbd-blue);
+  border-color: var(--lsvbd-blue);
 }
 
 .border-tigon-blue {
-  border-color: var(--evbd-blue);
+  border-color: var(--lsvbd-blue);
 }
 
 .border-tigon-green {
-  border-color: var(--evbd-green);
+  border-color: var(--lsvbd-green);
 }
 
 .border-tigon-orange {
-  border-color: var(--evbd-orange);
+  border-color: var(--lsvbd-orange);
 }
 
 .hover\:bg-tigon-red:hover {
-  background-color: var(--evbd-blue);
+  background-color: var(--lsvbd-blue);
 }
 
 .hover\:text-tigon-red:hover {
-  color: var(--evbd-blue);
+  color: var(--lsvbd-blue);
 }
 
 .hover\:text-tigon-green:hover {
-  color: var(--evbd-green);
+  color: var(--lsvbd-green);
 }
 
 .hover\:text-tigon-orange:hover {
-  color: var(--evbd-orange);
+  color: var(--lsvbd-orange);
 }

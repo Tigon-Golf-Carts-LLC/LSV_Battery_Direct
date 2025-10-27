@@ -22,14 +22,14 @@ export default function Header() {
   return (
     <>
       {/* Top Bar */}
-      <div className="bg-evbd-blue text-white py-2">
+      <div className="bg-lsvbd-blue text-white py-2">
         <div className="max-w-7xl mx-auto px-2 sm:px-4 lg:px-8">
           <div className="flex justify-center items-center text-xs sm:text-sm">
-            <span className="hidden sm:inline mr-2">Expert EV Battery Support:</span>
+            <span className="hidden sm:inline mr-2">Expert LSV Battery Support:</span>
             <Phone className="h-3 w-3 sm:h-4 sm:w-4 mr-1 sm:mr-2 text-white" />
             <a 
               href="tel:1-844-888-7732" 
-              className="font-semibold hover:text-evbd-orange transition-colors"
+              className="font-semibold hover:text-lsvbd-orange transition-colors"
             >
               1-844-888-7732
             </a>
@@ -46,7 +46,7 @@ export default function Header() {
               <div className="flex items-center cursor-pointer">
                 <img 
                   src="/evbd-logo.png" 
-                  alt="EV Battery Direct" 
+                  alt="LSV Battery Direct" 
                   className="h-16 sm:h-20 md:h-24 lg:h-28 w-auto"
                 />
               </div>
@@ -56,8 +56,8 @@ export default function Header() {
             <nav className="hidden md:flex space-x-8">
               {navigation.map((item) => (
                 <Link key={item.name} href={item.href}>
-                  <span className={`text-gray-700 hover:text-evbd-blue font-medium transition-colors cursor-pointer ${
-                    location === item.href ? "text-evbd-blue" : ""
+                  <span className={`text-gray-700 hover:text-lsvbd-blue font-medium transition-colors cursor-pointer ${
+                    location === item.href ? "text-lsvbd-blue" : ""
                   }`}>
                     {item.name}
                   </span>
@@ -69,7 +69,7 @@ export default function Header() {
             <div className="flex items-center space-x-2 sm:space-x-4">
               <a 
                 href="tel:1-844-888-7732" 
-                className="hidden lg:flex bg-evbd-orange text-white px-3 md:px-4 py-2 rounded-lg text-sm md:text-base font-semibold hover:bg-orange-600 transition-colors items-center"
+                className="hidden lg:flex bg-lsvbd-orange text-white px-3 md:px-4 py-2 rounded-lg text-sm md:text-base font-semibold hover:bg-orange-600 transition-colors items-center"
               >
                 <Phone className="h-4 w-4 mr-2 text-white" />
                 1-844-888-7732
@@ -78,11 +78,11 @@ export default function Header() {
               <Button
                 variant="ghost"
                 onClick={openCart}
-                className="relative p-2 text-evbd-blue hover:text-evbd-blue"
+                className="relative p-2 text-lsvbd-blue hover:text-lsvbd-blue"
               >
-                <ShoppingCart className="h-6 w-6 text-evbd-blue" />
+                <ShoppingCart className="h-6 w-6 text-lsvbd-blue" />
                 {itemCount > 0 && (
-                  <Badge className="absolute -top-1 -right-1 h-5 w-5 flex items-center justify-center text-xs bg-evbd-orange">
+                  <Badge className="absolute -top-1 -right-1 h-5 w-5 flex items-center justify-center text-xs bg-lsvbd-orange">
                     {itemCount}
                   </Badge>
                 )}
@@ -92,7 +92,7 @@ export default function Header() {
               <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
                 <SheetTrigger asChild>
                   <Button variant="ghost" className="md:hidden p-2">
-                    <Menu className="h-6 w-6 text-evbd-blue" />
+                    <Menu className="h-6 w-6 text-lsvbd-blue" />
                   </Button>
                 </SheetTrigger>
                 <SheetContent side="right" className="w-80">
@@ -100,7 +100,7 @@ export default function Header() {
                     {navigation.map((item) => (
                       <Link key={item.name} href={item.href}>
                         <span 
-                          className="block px-3 py-2 text-lg font-medium text-gray-700 hover:text-evbd-blue cursor-pointer"
+                          className="block px-3 py-2 text-lg font-medium text-gray-700 hover:text-lsvbd-blue cursor-pointer"
                           onClick={() => setIsMobileMenuOpen(false)}
                         >
                           {item.name}
@@ -110,7 +110,7 @@ export default function Header() {
                     <div className="border-t pt-4">
                       <a 
                         href="tel:1-844-888-7732" 
-                        className="flex items-center justify-center bg-evbd-orange text-white px-4 py-3 rounded-lg font-semibold"
+                        className="flex items-center justify-center bg-lsvbd-orange text-white px-4 py-3 rounded-lg font-semibold"
                       >
                         <Phone className="h-4 w-4 mr-2 text-white" />
                         Call Expert: 1-844-888-7732
