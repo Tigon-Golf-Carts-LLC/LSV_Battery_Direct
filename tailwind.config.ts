@@ -61,11 +61,11 @@ export default {
           border: "var(--sidebar-border)",
           ring: "var(--sidebar-ring)",
         },
-        // LSV Battery Direct Brand Colors - Main color is BLUE #af1f31
-        'tigon-red': "var(--tigon-red)",
-        'tigon-blue': "var(--tigon-blue)",
-        'tigon-green': "var(--tigon-green)",
-        'tigon-orange': "var(--tigon-orange)"
+        // LSV Battery Direct Brand Colors - Matching Logo
+        'lsvbd-blue': "var(--lsvbd-blue)",
+        'lsvbd-electric': "var(--lsvbd-electric)",
+        'lsvbd-green': "var(--lsvbd-green)",
+        'lsvbd-orange': "var(--lsvbd-orange)"
       },
       fontFamily: {
         sans: ["var(--font-sans)"],

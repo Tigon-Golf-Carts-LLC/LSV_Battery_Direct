@@ -52,11 +52,11 @@
   --tracking-normal: 0em;
   --spacing: 0.25rem;
   
-  /* LSV Battery Direct Brand Colors - Main color is BLUE #3f4895 */
-  --lsvbd-blue: hsl(234, 41%, 42%);
-  --lsvbd-electric: hsl(234, 41%, 42%);
-  --lsvbd-green: hsl(91, 47%, 49%);
-  --lsvbd-orange: hsl(20, 80%, 56%);
+  /* LSV Battery Direct Brand Colors - Matching Logo Colors */
+  --lsvbd-blue: hsl(230, 60%, 45%);
+  --lsvbd-electric: hsl(230, 60%, 45%);
+  --lsvbd-green: hsl(140, 70%, 50%);
+  --lsvbd-orange: hsl(355, 70%, 50%);
 }
 
 .dark {
