@@ -117,7 +117,7 @@ export default function ShoppingCartComponent() {
                   {cartItems.map((item) => (
                     <div key={item.id} className="flex gap-4 p-4 border rounded-lg">
                       <img
-                        src="/attached_assets/evbd-logo.png"
+                        src="/attached_assets/LSV BATTERY DIRCET_1761662096546.png"
                         alt={item.product?.name || "Battery"}
                         className="w-16 h-16 object-contain rounded"
                       />

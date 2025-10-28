@@ -45,7 +45,7 @@ export default function Header() {
             <Link href="/">
               <div className="flex items-center cursor-pointer">
                 <img 
-                  src="/evbd-logo.png" 
+                  src="/attached_assets/LSV BATTERY DIRCET_1761662096546.png" 
                   alt="LSV Battery Direct" 
                   className="h-16 sm:h-20 md:h-24 lg:h-28 w-auto"
                 />

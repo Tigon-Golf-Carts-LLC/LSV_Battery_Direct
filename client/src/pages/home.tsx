@@ -133,21 +133,21 @@ export default function Home() {
       description: "Shop smart! Everything you need to know before you buy Golf Cart Batteries: voltage configurations, pricing, and installation from LSV Battery Direct.",
       readTime: "5 min read",
       category: "BUYING GUIDE",
-      image: "/attached_assets/evbd-logo.png"
+      image: "/attached_assets/LSV BATTERY DIRCET_1761662096546.png"
     },
     {
       title: "Best low speed vehicle battery Technologies",
       description: "Compare & buy: Flooded Lead-Acid, AGM, Gel and Lithium technologies. LSV Battery Direct explains which to purchase for your needs.",
       readTime: "8 min read",
       category: "TECHNICAL",
-      image: "/attached_assets/evbd-logo.png"
+      image: "/attached_assets/LSV BATTERY DIRCET_1761662096546.png"
     },
     {
       title: "Which LSV Battery Should You Buy?",
       description: "Purchase the right battery for Golf Carts, LSV, NEV & MSV applications. LSV Battery Direct shopping guide for each vehicle type.",
       readTime: "6 min read",
       category: "SHOPPING",
-      image: "/attached_assets/evbd-logo.png"
+      image: "/attached_assets/LSV BATTERY DIRCET_1761662096546.png"
     }
   ];
 

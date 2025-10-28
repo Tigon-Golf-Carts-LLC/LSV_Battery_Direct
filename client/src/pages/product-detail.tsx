@@ -168,7 +168,7 @@ export default function ProductDetail() {
             <Card className="overflow-hidden">
               <div className="relative">
                 <img 
-                  src="/attached_assets/evbd-logo.png"
+                  src="/attached_assets/LSV BATTERY DIRCET_1761662096546.png"
                   alt={product.altText}
                   className="w-full h-96 object-contain bg-gray-50"
                 />

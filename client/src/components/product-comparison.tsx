@@ -48,7 +48,7 @@ export default function ProductComparison({ products, onRemoveProduct, onAddToCa
             
             <CardContent className="p-4">
               <img 
-                src="/attached_assets/evbd-logo.png"
+                src="/attached_assets/LSV BATTERY DIRCET_1761662096546.png"
                 alt={product.altText}
                 className="w-full h-32 object-contain rounded mb-3 bg-gray-50"
               />
