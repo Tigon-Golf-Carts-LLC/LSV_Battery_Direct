@@ -65,6 +65,14 @@ export function useDocumentHead({
       }
     };
 
+    // Helper to remove meta tags
+    const removeMeta = (property: string) => {
+      const meta = document.querySelector(`meta[property="${property}"]`);
+      if (meta) {
+        meta.remove();
+      }
+    };
+
     // Set Open Graph tags
     updateOrCreateMeta('og:locale', seoConfig.ogLocale);
     updateOrCreateMeta('og:type', ogType);
@@ -73,7 +81,7 @@ export function useDocumentHead({
     updateOrCreateMeta('og:url', window.location.href);
     updateOrCreateMeta('og:site_name', seoConfig.siteName);
     
-    // Article-specific tags
+    // Article-specific tags - add when article, remove when not article
     if (ogType === 'article') {
       if (articlePublisher) {
         updateOrCreateMeta('article:publisher', articlePublisher);
@@ -87,6 +95,10 @@ export function useDocumentHead({
         // Use current time as fallback
         updateOrCreateMeta('article:modified_time', new Date().toISOString());
       }
+    } else {
+      // Remove article-specific tags when page type is not article
+      removeMeta('article:publisher');
+      removeMeta('article:modified_time');
     }
     
     // Image tags with fallback
