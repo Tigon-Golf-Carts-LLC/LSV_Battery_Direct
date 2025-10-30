@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { seoConfig } from '@/config/seo-config';
 
 export interface SEOData {
   title: string;
@@ -6,9 +7,23 @@ export interface SEOData {
   ogImage?: string;
   ogImageWidth?: number;
   ogImageHeight?: number;
+  ogType?: 'website' | 'article';
+  articlePublisher?: string;
+  articleModifiedTime?: string;
+  twitterCard?: 'summary' | 'summary_large_image';
 }
 
-export function useDocumentHead({ title, description, ogImage, ogImageWidth, ogImageHeight }: SEOData) {
+export function useDocumentHead({ 
+  title, 
+  description, 
+  ogImage, 
+  ogImageWidth, 
+  ogImageHeight,
+  ogType = 'website',
+  articlePublisher,
+  articleModifiedTime,
+  twitterCard = 'summary_large_image'
+}: SEOData) {
   useEffect(() => {
     // Update document title
     document.title = title;
@@ -24,7 +39,7 @@ export function useDocumentHead({ title, description, ogImage, ogImageWidth, ogI
       document.head.appendChild(metaDescription);
     }
 
-    // Update or create Open Graph meta tags
+    // Helper to update or create Open Graph meta tags
     const updateOrCreateMeta = (property: string, content: string) => {
       let meta = document.querySelector(`meta[property="${property}"]`);
       if (meta) {
@@ -37,8 +52,8 @@ export function useDocumentHead({ title, description, ogImage, ogImageWidth, ogI
       }
     };
 
-    // Update or create Twitter Card meta tags
-    const updateOrCreateTwitterMeta = (name: string, content: string) => {
+    // Helper to update or create Twitter/name meta tags
+    const updateOrCreateNameMeta = (name: string, content: string) => {
       let meta = document.querySelector(`meta[name="${name}"]`);
       if (meta) {
         meta.setAttribute('content', content);
@@ -51,23 +66,62 @@ export function useDocumentHead({ title, description, ogImage, ogImageWidth, ogI
     };
 
     // Set Open Graph tags
+    updateOrCreateMeta('og:locale', seoConfig.ogLocale);
+    updateOrCreateMeta('og:type', ogType);
     updateOrCreateMeta('og:title', title);
     updateOrCreateMeta('og:description', description);
-    updateOrCreateMeta('og:type', 'website');
     updateOrCreateMeta('og:url', window.location.href);
+    updateOrCreateMeta('og:site_name', seoConfig.siteName);
     
-    if (ogImage) {
-      updateOrCreateMeta('og:image', ogImage);
-      if (ogImageWidth) updateOrCreateMeta('og:image:width', ogImageWidth.toString());
-      if (ogImageHeight) updateOrCreateMeta('og:image:height', ogImageHeight.toString());
+    // Article-specific tags
+    if (ogType === 'article') {
+      if (articlePublisher) {
+        updateOrCreateMeta('article:publisher', articlePublisher);
+      } else if (seoConfig.social.facebook) {
+        updateOrCreateMeta('article:publisher', seoConfig.social.facebook);
+      }
+      
+      if (articleModifiedTime) {
+        updateOrCreateMeta('article:modified_time', articleModifiedTime);
+      } else {
+        // Use current time as fallback
+        updateOrCreateMeta('article:modified_time', new Date().toISOString());
+      }
+    }
+    
+    // Image tags with fallback
+    const finalImage = ogImage || seoConfig.defaultImage;
+    const finalWidth = ogImageWidth || seoConfig.defaultImageWidth;
+    const finalHeight = ogImageHeight || seoConfig.defaultImageHeight;
+    
+    if (finalImage) {
+      // Make sure image URL is absolute
+      const imageUrl = finalImage.startsWith('http') ? finalImage : `${window.location.origin}${finalImage}`;
+      updateOrCreateMeta('og:image', imageUrl);
+      updateOrCreateMeta('og:image:width', finalWidth.toString());
+      updateOrCreateMeta('og:image:height', finalHeight.toString());
+      
+      // Determine image type from extension
+      const imageType = finalImage.endsWith('.png') ? 'image/png' : 
+                       finalImage.endsWith('.jpg') || finalImage.endsWith('.jpeg') ? 'image/jpeg' :
+                       finalImage.endsWith('.gif') ? 'image/gif' :
+                       finalImage.endsWith('.webp') ? 'image/webp' :
+                       'image/jpeg'; // default
+      updateOrCreateMeta('og:image:type', imageType);
     }
 
     // Set Twitter Card tags
-    updateOrCreateTwitterMeta('twitter:card', 'summary_large_image');
-    updateOrCreateTwitterMeta('twitter:title', title);
-    updateOrCreateTwitterMeta('twitter:description', description);
-    if (ogImage) {
-      updateOrCreateTwitterMeta('twitter:image', ogImage);
+    updateOrCreateNameMeta('twitter:card', twitterCard);
+    updateOrCreateNameMeta('twitter:title', title);
+    updateOrCreateNameMeta('twitter:description', description);
+    
+    if (finalImage) {
+      const imageUrl = finalImage.startsWith('http') ? finalImage : `${window.location.origin}${finalImage}`;
+      updateOrCreateNameMeta('twitter:image', imageUrl);
     }
-  }, [title, description, ogImage, ogImageWidth, ogImageHeight]);
+    
+    if (seoConfig.social.twitter) {
+      updateOrCreateNameMeta('twitter:site', seoConfig.social.twitter);
+    }
+  }, [title, description, ogImage, ogImageWidth, ogImageHeight, ogType, articlePublisher, articleModifiedTime, twitterCard]);
 }
