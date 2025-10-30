@@ -34,6 +34,15 @@ Added fallback meta tags in the HTML `<head>`:
 - Search engine verification placeholders
 - Social profile link (rel="me")
 
+## Technical Implementation Notes
+
+### Article Tag Cleanup
+The `useDocumentHead` hook automatically manages article-specific meta tags:
+- When `ogType="article"` → adds `article:publisher` and `article:modified_time`
+- When `ogType="website"` (default) → removes article-specific tags to prevent stale metadata
+
+This ensures that navigating from an article page to a standard page properly cleans up article-specific metadata.
+
 ## How to Use
 
 ### Basic Usage (Current Implementation)
